@@ -1,0 +1,19 @@
+<?php
+$config['installed'] = true;
+$config['env'] = 'prod';
+$config['site_url'] = 'http://57.128.198.208';
+$config['server_path'] = '/home/ots/';
+$config['gzip_output'] = false;
+$config['cache_engine'] = 'auto';
+$config['cache_prefix'] = 'myaac_syhe5z9s';
+$config['database_auto_migrate'] = true;
+$config['database_overwrite'] = false;
+$config['database_host'] = '127.0.0.1';
+$config['database_port'] = 3306;
+$config['database_user'] = '';
+$config['database_password'] = '';
+$config['database_name'] = '';
+$config['database_socket'] = '';
+$config['database_hash'] = 'sha1';
+$config['database_log'] = false;
+$config['database_persistent'] = false;
